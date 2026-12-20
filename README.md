@@ -14,8 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# Hey there! 👋
-
 I'm **Nurbek**, a frontend developer from Uzbekistan 🇺🇿.
 
 I love turning ideas into reality through code. I enjoy creating modern websites, experimenting with new technologies, and building digital experiences that look great and work smoothly.
