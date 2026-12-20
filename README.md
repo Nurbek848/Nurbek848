@@ -38,5 +38,4 @@ I've been working on personal projects, exploring creative ideas, and constantly
 - GitHub: [My GitHub](https://github.com/Nurbek848)
 
 ---
-
-\<p align="center">   \<i>"Dream it. Build it. Make it real."\</i> \</p>
+“Dream it. Build it. Make it real.”
