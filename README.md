@@ -35,7 +35,7 @@ I've been working on personal projects, exploring creative ideas, and constantly
 ### Let's Connect!
 
 - Instagram: [Your Instagram](https://www.instagram.com/1.hamroyevv/)
-- GitHub: [My GitHub](https://github.com/Nurbek848)
+- GitHub: [My GitHub](https://github.com/Nurbekxdev)
 
 ---
 “Dream it. Build it. Make it real.”
